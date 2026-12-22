@@ -1,4 +1,5 @@
 # Prompt Busters: AVL Policy Compiler
+<img width="225" height="221" alt="image" src="https://github.com/user-attachments/assets/c539f13e-4e28-436b-9c21-608c2abfb34f" />
 
 **Challenge #4, Policy Compiler.** Agentic AI Security Hackathon, Bar-Ilan University, 2026.
 
@@ -136,3 +137,5 @@ deny rules cover it only together.
 ## License
 
 Apache-2.0, see [LICENSE](LICENSE).
+
+
